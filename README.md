@@ -91,6 +91,10 @@ Drop-in replacements for the in-tree reference vector / document stores in each 
 - [Haystack](docs/integrations/haystack.md) — `pip install turbovec[haystack]` · replaces `haystack.document_stores.in_memory.InMemoryDocumentStore`
 - [Agno](docs/integrations/agno.md) — `pip install turbovec[agno]` · replaces `agno.vectordb.lancedb.LanceDb`
 
+### Apple Silicon + MLX
+
+turbovec (CPU NEON) composes with [MLX](https://github.com/ml-explore/mlx) (Apple GPU) — different compute units, one pool of unified memory. [examples/mlx](examples/mlx/README.md) has three runnable patterns with measured results on an M4: a fully local RAG pipeline (MLX embeds, turbovec searches), a two-stage coarse-then-rescore retriever (4-bit index + ~0.07 ms/query GPU rescore reaches recall@10 = 0.9994 on GloVe-1.18M at 7.7× compression), and a head-to-head crossover benchmark vs exact GPU brute force (2-bit wins both latency axes from 50K vectors at 8× less memory).
+
 ## Rust
 
 ```bash

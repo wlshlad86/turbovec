@@ -1,0 +1,158 @@
+{
+  "sizes": [
+    10000,
+    50000,
+    100000,
+    250000,
+    500000,
+    1000000
+  ],
+  "n_batch_queries": 100,
+  "fp16_oracle_recall_vs_fp32": 1.0,
+  "rows": [
+    {
+      "n": 10000,
+      "dim": 1536,
+      "k": 10,
+      "arms": {
+        "gpu_fp16_exact": {
+          "mem_mb": 30.72,
+          "batch_ms_per_q": 0.026540830003796145,
+          "single_q_ms": 0.8384169923374429
+        },
+        "turbovec_2bit": {
+          "mem_mb": 3.88,
+          "batch_ms_per_q": 0.03600165990064852,
+          "single_q_ms": 0.2850419987225905,
+          "recall_vs_exact": 0.58
+        },
+        "turbovec_4bit": {
+          "mem_mb": 7.72,
+          "batch_ms_per_q": 0.05683790994226001,
+          "single_q_ms": 0.4443340003490448,
+          "recall_vs_exact": 0.851
+        }
+      }
+    },
+    {
+      "n": 50000,
+      "dim": 1536,
+      "k": 10,
+      "arms": {
+        "gpu_fp16_exact": {
+          "mem_mb": 153.6,
+          "batch_ms_per_q": 0.1178250000521075,
+          "single_q_ms": 1.9118329946650192
+        },
+        "turbovec_2bit": {
+          "mem_mb": 19.4,
+          "batch_ms_per_q": 0.09986667006160133,
+          "single_q_ms": 0.7617090013809502,
+          "recall_vs_exact": 0.493
+        },
+        "turbovec_4bit": {
+          "mem_mb": 38.6,
+          "batch_ms_per_q": 0.1797887499560602,
+          "single_q_ms": 1.3993330067023635,
+          "recall_vs_exact": 0.827
+        }
+      }
+    },
+    {
+      "n": 100000,
+      "dim": 1536,
+      "k": 10,
+      "arms": {
+        "gpu_fp16_exact": {
+          "mem_mb": 307.2,
+          "batch_ms_per_q": 0.24400207999860868,
+          "single_q_ms": 3.6130829976173118
+        },
+        "turbovec_2bit": {
+          "mem_mb": 38.8,
+          "batch_ms_per_q": 0.18102415997418575,
+          "single_q_ms": 1.2975420104339719,
+          "recall_vs_exact": 0.48
+        },
+        "turbovec_4bit": {
+          "mem_mb": 77.2,
+          "batch_ms_per_q": 0.33669084004941396,
+          "single_q_ms": 2.533040998969227,
+          "recall_vs_exact": 0.799
+        }
+      }
+    },
+    {
+      "n": 250000,
+      "dim": 1536,
+      "k": 10,
+      "arms": {
+        "gpu_fp16_exact": {
+          "mem_mb": 768.0,
+          "batch_ms_per_q": 0.6370208399312105,
+          "single_q_ms": 8.400667007663287
+        },
+        "turbovec_2bit": {
+          "mem_mb": 97.0,
+          "batch_ms_per_q": 0.43070750005426817,
+          "single_q_ms": 3.115708997938782,
+          "recall_vs_exact": 0.461
+        },
+        "turbovec_4bit": {
+          "mem_mb": 193.0,
+          "batch_ms_per_q": 0.8239920900086872,
+          "single_q_ms": 5.841291000251658,
+          "recall_vs_exact": 0.799
+        }
+      }
+    },
+    {
+      "n": 500000,
+      "dim": 1536,
+      "k": 10,
+      "arms": {
+        "gpu_fp16_exact": {
+          "mem_mb": 1536.0,
+          "batch_ms_per_q": 1.3459804200101644,
+          "single_q_ms": 16.648832999635488
+        },
+        "turbovec_2bit": {
+          "mem_mb": 194.0,
+          "batch_ms_per_q": 0.8556895899528172,
+          "single_q_ms": 6.513832995551638,
+          "recall_vs_exact": 0.43
+        },
+        "turbovec_4bit": {
+          "mem_mb": 386.0,
+          "batch_ms_per_q": 1.664665839925874,
+          "single_q_ms": 11.929165993933566,
+          "recall_vs_exact": 0.819
+        }
+      }
+    },
+    {
+      "n": 1000000,
+      "dim": 1536,
+      "k": 10,
+      "arms": {
+        "gpu_fp16_exact": {
+          "mem_mb": 3072.0,
+          "batch_ms_per_q": 2.888664579950273,
+          "single_q_ms": 41.84816699125804
+        },
+        "turbovec_2bit": {
+          "mem_mb": 388.0,
+          "batch_ms_per_q": 1.7043016699608415,
+          "single_q_ms": 11.757332991692238,
+          "recall_vs_exact": 0.395
+        },
+        "turbovec_4bit": {
+          "mem_mb": 772.0,
+          "batch_ms_per_q": 3.2928979200369213,
+          "single_q_ms": 22.41712500108406,
+          "recall_vs_exact": 0.788
+        }
+      }
+    }
+  ]
+}

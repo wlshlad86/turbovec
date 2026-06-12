@@ -1,0 +1,100 @@
+{
+  "passages": 143,
+  "dim": 384,
+  "embed_s": 3.6321167499991134,
+  "index_ms": 79.473332996713,
+  "fp32_mb": 0.219648,
+  "index_mb": 0.029172,
+  "queries": [
+    {
+      "query": "How do I restrict search results to an allowlist of ids?",
+      "hits": [
+        {
+          "score": 0.748525083065033,
+          "source": "README.md:53"
+        },
+        {
+          "score": 0.728127658367157,
+          "source": "docs/integrations/langchain.md:107"
+        },
+        {
+          "score": 0.6735665798187256,
+          "source": "CHANGELOG.md:604"
+        }
+      ]
+    },
+    {
+      "query": "What file format does the index use on disk?",
+      "hits": [
+        {
+          "score": 0.6770398020744324,
+          "source": "CHANGELOG.md:450"
+        },
+        {
+          "score": 0.6741900444030762,
+          "source": "CHANGELOG.md:371"
+        },
+        {
+          "score": 0.6397667527198792,
+          "source": "docs/api.md:1"
+        }
+      ]
+    },
+    {
+      "query": "How does turbovec compare to FAISS on search speed?",
+      "hits": [
+        {
+          "score": 0.8005207180976868,
+          "source": "README.md:14"
+        },
+        {
+          "score": 0.7445785999298096,
+          "source": "README.md:125"
+        },
+        {
+          "score": 0.7425345778465271,
+          "source": "README.md:155"
+        }
+      ]
+    },
+    {
+      "query": "How do I delete a vector from the index?",
+      "hits": [
+        {
+          "score": 0.7195231914520264,
+          "source": "docs/integrations/llama_index.md:35"
+        },
+        {
+          "score": 0.7138276696205139,
+          "source": "docs/integrations/agno.md:96"
+        },
+        {
+          "score": 0.6962160468101501,
+          "source": "docs/integrations/llama_index.md:77"
+        }
+      ]
+    },
+    {
+      "query": "Does adding vectors require a training step?",
+      "hits": [
+        {
+          "score": 0.638891339302063,
+          "source": "docs/api.md:41"
+        },
+        {
+          "score": 0.6293487548828125,
+          "source": "docs/integrations/llama_index.md:17"
+        },
+        {
+          "score": 0.622984766960144,
+          "source": "docs/integrations/agno.md:138"
+        }
+      ]
+    }
+  ],
+  "overlap": {
+    "n": 2048,
+    "sequential_s": 45.07511229100055,
+    "overlapped_s": 44.71123966699815
+  }
+}

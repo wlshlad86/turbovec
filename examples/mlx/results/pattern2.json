@@ -1,0 +1,30 @@
+{
+  "dataset": "glove-200-angular",
+  "n": 1183514,
+  "dim": 200,
+  "n_queries": 1000,
+  "k": 10,
+  "rescore_r": 100,
+  "oracle_recall_vs_gt": 0.999,
+  "fp32_mb": 946.8112,
+  "arms": [
+    {
+      "bit_width": 2,
+      "index_mb": 63.909756,
+      "build_s": 2.5061124579951866,
+      "recall_direct": 0.6246,
+      "recall_rescored": 0.9745,
+      "ms_per_query_direct": 0.4158529160049511,
+      "ms_per_query_two_stage": 0.48453229099686723
+    },
+    {
+      "bit_width": 4,
+      "index_mb": 123.085456,
+      "build_s": 2.7114485000056447,
+      "recall_direct": 0.8749,
+      "recall_rescored": 0.9994,
+      "ms_per_query_direct": 0.6064169169985689,
+      "ms_per_query_two_stage": 0.664219124999363
+    }
+  ]
+}
