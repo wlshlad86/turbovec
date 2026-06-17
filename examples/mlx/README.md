@@ -49,6 +49,26 @@ where each arm wins — and that the GPU arm's memory bill is what caps it on a
 
 Results land in `examples/mlx/results/*.json`.
 
+## `local_search.py` — the patterns as a usable tool
+
+The three patterns above are benchmarks. `local_search.py` wires the best of
+them (GPU embed → turbovec index → GPU rescore) into one offline tool that
+indexes a folder of your own `.md` / `.txt` / `.pdf` files and answers
+questions against it — no cloud, no API key.
+
+```bash
+.venv-mlx/bin/pip install pypdf   # only needed for PDF files
+
+# build an index from a folder, then query it
+.venv-mlx/bin/python examples/mlx/local_search.py index ~/Notes --db mynotes
+.venv-mlx/bin/python examples/mlx/local_search.py search "what did I decide about pricing" --db mynotes -k 5
+```
+
+`index` writes `<db>.tv` (the compressed index) plus two sidecars: the chunk
+text (turbovec stores only vectors) and an fp16 copy used for the exact GPU
+rescore. Re-run `index` when the files change; `search` loads the saved index
+and never re-reads the source files.
+
 ## Measured results (Mac mini M4, 16 GB, macOS 15 / Darwin 25.6, turbovec 0.8.0, mlx 0.31.2)
 
 The committed JSONs in `results/` are one full run on the machine above.
